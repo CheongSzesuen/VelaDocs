@@ -26,4 +26,4 @@ Write-Host 'Starting launcher...'
 ```
 
 ## 许可证
-Docs来自小米vela官方文档，爬取供开发者使用，仅用于学习交流。
+Docs来自小米vela官方文档，爬取供开发者使用，仅用于学习交流。 
